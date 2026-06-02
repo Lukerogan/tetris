@@ -1,0 +1,46 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>Neon Tetris</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" charset="utf-8"></script>
+  </head>
+  <body>
+    <div class="app-shell">
+      <header>
+        <h1>Neon Tetris</h1>
+        <p class="subtitle">Use the arrow keys to move, rotate, and drop the blocks.</p>
+      </header>
+
+      <div class="controls">
+        <div class="score-panel">
+          <span class="label">Score</span>
+          <span id="score">0</span>
+        </div>
+        <button id="start-button">Start / Pause</button>
+      </div>
+
+      <div class="container">
+        <div class="grid"></div>
+
+        <aside class="sidebar">
+          <div class="next-card">
+            <div class="panel-title">Next</div>
+            <div class="mini-grid"></div>
+          </div>
+
+          <div class="help-card">
+            <div class="panel-title">Controls</div>
+            <ul>
+              <li><strong>←</strong> Move left</li>
+              <li><strong>→</strong> Move right</li>
+              <li><strong>↑</strong> Rotate</li>
+              <li><strong>↓</strong> Soft drop</li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </body>
+</html>
